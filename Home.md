@@ -1,2 +1,2 @@
 Welcome to the plugd wiki!
-API
+* [API](https://github.com/codrcodr/plugd/wiki/Api)
